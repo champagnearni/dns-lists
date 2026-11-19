@@ -21,3 +21,4 @@
 @@||tacohome.cc
 @@||stats.cc
 @@||controlhub.top^$important
+@@||nfsunderground2.site
