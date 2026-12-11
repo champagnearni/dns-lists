@@ -23,3 +23,4 @@
 @@||controlhub.top^$important
 @@||nfsunderground2.site
 @@||recomp.fyi
+@@||fitgirl-repacks.site
